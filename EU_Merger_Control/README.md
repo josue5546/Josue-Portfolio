@@ -92,7 +92,7 @@ ChatGPT was used as both a learning and productivity tool to support a structure
 Explore the completed analysis and supporting documents:
 
 | **Deliverable** | **Description** |
-|---|---|
+| --- | --- |
 | [Consulting Reports](./reports/) | Full English consulting report, editable Word version and French executive summary covering the findings, methodology and proposed regulatory diligence strategy. |
 | [Management Presentation](./presentation/) | Executive PowerPoint presentation highlighting regulatory evidence, statistical findings, DCES priorities, the proposed roadmap and conclusions. |
 | [Power BI Dashboard](./powerbi/) | Four-page regulatory intelligence dashboard covering historical merger outcomes, review pathways, sector comparisons and management recommendations. |
