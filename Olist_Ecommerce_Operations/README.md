@@ -105,14 +105,14 @@ Statistical analysis found that multi-seller orders remained associated with hig
 
 The project followed a structured analytical workflow.
 
-| Stage | Tools | Work Completed |
-|---|---|---|
-| Data preparation | Excel Power Query | Cleaning, data-type checks and consolidation of order-level reviews |
-| Database management | MySQL | Creating cleaned tables and validating relationships |
-| Operational analysis | SQL | Delivery KPIs, fulfilment timings, seller performance and geographical comparisons |
-| Statistical analysis | Python | Hypothesis testing, confidence intervals, risk ratios, logistic regression and robustness checks |
-| Data visualisation | Power BI | Four-page operational performance and customer experience dashboard |
-| Management communication | PowerPoint and PDF | Executive presentation, consulting report and French executive synthesis |
+| **Folder** | **Description** |
+| --- | --- |
+| [01 — Executive Materials](./01_Executive_Materials/) | Executive PowerPoint presentation, PDF presentation and French executive synthesis. |
+| [02 — Full Report](./02_Full_Report/) | Complete English consulting report, including methodology, analysis, recommendations and Power BI appendix. |
+| [03 — Dashboard](./03_Dashboard/) | Four-page Power BI dashboard exported as a PDF for easy viewing. |
+| [04 — SQL](./04_SQL/) | Database preparation, data validation, business analysis and Power BI model SQL scripts. |
+| [05 — Python](./05_Python/) | Statistical analysis notebook, including hypothesis tests, confidence intervals and regression models. |
+| [06 — Documentation](./06_Documentation/) | Dataset sources, selection rationale, cleaning methodology, assumptions and analytical limitations. |
 
 The analytical results were validated before being incorporated into the final reports and dashboard.
 
