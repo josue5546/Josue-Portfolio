@@ -135,8 +135,8 @@ A proposed 90-day roadmap is included in the executive presentation and full con
 
 The repository is organised into six folders so readers can move easily from the executive findings to the underlying technical work.
 
-| Folder | Description |
-|---|---|
+| **Folder** | **Description** |
+| --- | --- |
 | [01 — Executive Materials](./01_Executive_Materials/) | Executive PowerPoint presentation, PDF presentation and French executive synthesis. |
 | [02 — Full Report](./02_Full_Report/) | Complete English consulting report, including methodology, analysis, recommendations and Power BI appendix. |
 | [03 — Dashboard](./03_Dashboard/) | Four-page Power BI dashboard exported as a PDF for easy viewing. |
