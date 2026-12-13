@@ -10,7 +10,7 @@ Through these projects, I've had the opportunity to work with different datasets
 
 Feel free to explore my projects, reports, dashboards and technical work below.
 
-**[Visit my Portfolio Website — English | Français](https://josue5546.github.io/)**
+[**Visit my Portfolio Website — English | Français**](https://josue5546.github.io/)
 
 ---
 
@@ -22,7 +22,7 @@ This project explores why customers leave a telecommunications company, which cu
 
 **Tools:** SQL, Python and Power BI
 
-[Explore the project](https://github.com/josue5546/telco-customer-churn-analysis)
+[Explore the project](./Telecom_Customer_Churn/)
 
 ### Olist — Delivery Performance & Customer Experience
 
@@ -30,7 +30,7 @@ In this project, I explore how delivery delays, seller performance and logistics
 
 **Tools:** Excel, Power Query, SQL, Python and Power BI
 
-[Explore the project](https://github.com/josue5546/olist-ecommerce-operations)
+[Explore the project](./Olist_Ecommerce_Operations/)
 
 ### IT Incident Operations & Service Improvement
 
@@ -38,7 +38,7 @@ This project looks at how IT incidents are handled and resolved. I explore resol
 
 **Tools:** Excel, Power Query, SQL, Python and Power BI
 
-[Explore the project](https://github.com/josue5546/IT-Incident-Operations-Consulting)
+[Explore the project](./IT_Service_Management/)
 
 ### EU Merger Control & Due Diligence
 
@@ -46,23 +46,23 @@ This project explores historical merger and acquisition cases reviewed by the Eu
 
 **Tools:** Excel, Power Query, SQL, Python and Power BI
 
-[Explore the project](https://github.com/josue5546/eu-merger-control-regulatory-intelligence)
+[Explore the project](./EU_Merger_Control/)
 
 ---
 
 ## Tools & Skills
 
-| Area | Tools and Skills |
-|---|---|
-| Data Preparation | Excel, Power Query |
-| Database Management | SQL, MySQL |
-| Programming | Python, Pandas, NumPy |
-| Statistical Analysis | Hypothesis testing, regression analysis |
-| Business Intelligence | Power BI, DAX, data visualisation |
-| Predictive Analytics | Predictive modelling, model evaluation |
-| Business Analysis | Problem-solving, KPIs, business recommendations |
+| **Area**                | **Tools and Skills**                            |
+| ----------------------- | ----------------------------------------------- |
+| Data Preparation        | Excel, Power Query                              |
+| Database Management     | SQL, MySQL                                      |
+| Programming             | Python, Pandas, NumPy                           |
+| Statistical Analysis    | Hypothesis testing, regression analysis         |
+| Business Intelligence   | Power BI, DAX, data visualisation               |
+| Predictive Analytics    | Predictive modelling, model evaluation          |
+| Business Analysis       | Problem-solving, KPIs, business recommendations |
 | Artificial Intelligence | Generative AI, AI-assisted analytical workflows |
-| Communication | Reports, presentations, data storytelling |
+| Communication           | Reports, presentations, data storytelling       |
 
 ---
 
@@ -104,7 +104,7 @@ Depending on the project, you'll find:
 
 I use ChatGPT throughout my projects to help me structure problems, develop code, overcome technical challenges, explore analytical methods and improve how I communicate my findings.
 
-I work through the technical implementation myself and check the results. 
+I work through the technical implementation myself and check the results.
 
 I see AI as a valuable tool for learning, problem-solving and improving productivity.
 
@@ -122,7 +122,7 @@ Vous trouverez dans mes projets des rapports, des tableaux de bord, des analyses
 
 Mon site portfolio est disponible en français et en anglais. Des synthèses en français sont également disponibles dans les dépôts de projets.
 
-**[Découvrir mon portfolio](https://josue5546.github.io/)**
+[**Découvrir mon portfolio**](https://josue5546.github.io/)
 
 ---
 
