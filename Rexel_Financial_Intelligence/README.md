@@ -4,6 +4,8 @@
 
 [**Accéder à l'application interactive**](https://josue-financial-intelligence.streamlit.app/)
 
+[**Executive Summary — English (PDF)**](./04_Documentation/Executive_Summary_EN.pdf)
+
 ---
 
 **Analyse financière | Modélisation prédictive | Business Intelligence | Simulation de scénarios**
