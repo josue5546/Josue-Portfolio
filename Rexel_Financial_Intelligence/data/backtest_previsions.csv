@@ -1,0 +1,37 @@
+﻿periode,modele,ca_reel_meur,ca_prevu_meur,nb_observations_passes
+2023-T1,Naïf saisonnier,4927.9,4377.4,16
+2023-T1,Saisonnier ajusté,4927.9,5639.652361675374,16
+2023-T1,Régression linéaire saisonnière,4927.9,4623.2375,16
+2023-T2,Naïf saisonnier,4835.1,4705.4,17
+2023-T2,Saisonnier ajusté,4835.1,5741.684435551522,17
+2023-T2,Régression linéaire saisonnière,4835.1,4806.145,17
+2023-T3,Naïf saisonnier,4665.1,4816.6,18
+2023-T3,Saisonnier ajusté,4665.1,5547.695656922671,18
+2023-T3,Régression linéaire saisonnière,4665.1,4864.695833333334,18
+2023-T4,Naïf saisonnier,4725.3,4802.3,19
+2023-T4,Saisonnier ajusté,4725.3,5170.453102924266,19
+2023-T4,Régression linéaire saisonnière,4725.3,5045.557142857144,19
+2024-T1,Naïf saisonnier,4707.4,4927.9,20
+2024-T1,Saisonnier ajusté,4707.4,4956.309569201723,20
+2024-T1,Régression linéaire saisonnière,4707.4,5105.230000000001,20
+2024-T2,Naïf saisonnier,4922.3,4835.1,21
+2024-T2,Saisonnier ajusté,4922.3,4720.296095733534,21
+2024-T2,Régression linéaire saisonnière,4922.3,5121.434736842104,21
+2024-T3,Naïf saisonnier,4762.3,4665.1,22
+2024-T3,Saisonnier ajusté,4762.3,4554.33255076555,22
+2024-T3,Régression linéaire saisonnière,4762.3,5103.26,22
+2024-T4,Naïf saisonnier,4893.1,4725.3,23
+2024-T4,Saisonnier ajusté,4893.1,4730.027198551144,23
+2024-T4,Régression linéaire saisonnière,4893.1,5241.8848,23
+2025-T1,Naïf saisonnier,4825.0,4707.4,24
+2025-T1,Saisonnier ajusté,4825.0,4798.889151057551,24
+2025-T1,Régression linéaire saisonnière,4825.0,5265.9175,24
+2025-T2,Naïf saisonnier,4950.3,4922.3,25
+2025-T2,Saisonnier ajusté,4950.3,5035.063763626725,25
+2025-T2,Régression linéaire saisonnière,4950.3,5310.073188405797,25
+2025-T3,Naïf saisonnier,4758.2,4762.3,26
+2025-T3,Saisonnier ajusté,4758.2,4871.3983628627975,26
+2025-T3,Régression linéaire saisonnière,4758.2,5249.377564102564,26
+2025-T4,Naïf saisonnier,4881.1,4893.1,27
+2025-T4,Saisonnier ajusté,4881.1,4968.136522831142,27
+2025-T4,Régression linéaire saisonnière,4881.1,5369.982758620692,27

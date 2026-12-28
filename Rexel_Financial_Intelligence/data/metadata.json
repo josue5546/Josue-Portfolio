@@ -1,0 +1,20 @@
+{
+  "entreprise": "Rexel",
+  "unite_montants": "M€",
+  "derniere_observation_ca": "2026-09-30",
+  "derniers_etats_financiers": "2026-06-30",
+  "modele_retenu": "Naïf saisonnier",
+  "critere_selection": "MAE 2023–2025",
+  "validation": {
+    "debut": "2023-T1",
+    "fin": "2025-T4",
+    "nb": 12
+  },
+  "test": {
+    "debut": "2026-T1",
+    "fin": "2026-T3",
+    "nb": 3
+  },
+  "previsions": "Estimations pédagogiques ; pas de prévision officielle",
+  "scenarios": "Sensibilités illustratives, non probabilistes"
+}

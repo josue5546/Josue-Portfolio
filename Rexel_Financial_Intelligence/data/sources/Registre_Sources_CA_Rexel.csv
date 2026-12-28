@@ -1,0 +1,49 @@
+﻿id_source,periode_source,document,emetteur,url_source,date_consultation,note_extraction
+Q-2017-T1,2017-T1,Résultats T1 2017,Rexel,https://ppr.rexel.com/app/uploads/2017/04/2017-Q1-results-PR-vdef-VF.pdf#page=2,2026-12-24,"Analyse des résultats, ventes publiées"
+Q-2017-T2,2017-T2,Résultats T2 et S1 2017,Rexel,https://www.rexel.com/app/uploads/2017/07/2017-Q2-results-PR-VF-vdef.pdf#page=10,2026-12-24,Compte de résultat consolidé
+Q-2017-T3,2017-T3,Résultats T3 et 9 mois 2017,Rexel,https://www.rexel.com/app/uploads/2017/10/2017-Q3-results-CP-VF-vDef.pdf#page=11,2026-12-24,Chiffre d’affaires et rentabilité par zone géographique
+Q-2017-T4,2017-T4,Information financière annuelle 2017,Rexel,https://www.rexel.com/app/uploads/2018/02/Information-financiere-2017.12-FR.pdf#page=9,2026-12-24,"Compte de résultat consolidé, chiffres publiés initiaux"
+Q-2018-T1,2018-T1,"Assemblée générale 2019, présentation",Rexel,https://www.rexel.com/content/uploads/sites/2/2019/02/AG-2019-Rexel.pdf#page=18,2026-12-24,"T1 2018 publié ajusté de 3,9 M€ au titre des frais de port IFRS 15; valeur initiale 3178,3 M€ (ALT-01)"
+Q-2018-T2,2018-T2,Rapport financier S1 2018,Rexel,https://www.rexel.com/app/uploads/2018/07/REXEL-2018.06-Info-fi-VFR.pdf#page=9,2026-12-24,Compte de résultat consolidé
+Q-2018-T3,2018-T3,Résultats T3 et 9 mois 2018,Rexel,https://www.rexel.com/app/uploads/2018/10/2018-Q3-results-CP-VF.pdf#page=11,2026-12-24,Compte de résultat consolidé
+Q-2018-T4,2018-T4,Rapport financier annuel 2018,Rexel,https://www.rexel.com/app/uploads/2019/02/Rapport-financier-du-4eme-trimestre-de-lannee-2018-1.pdf#page=9,2026-12-24,"Compte de résultat consolidé; valeur 3496,9 M€"
+Q-2019-T1,2019-T1,"Assemblée générale 2019, présentation",Rexel,https://www.rexel.com/content/uploads/sites/2/2019/02/AG-2019-Rexel.pdf#page=18,2026-12-24,T1 2019 publié; comparatif 2018 ajusté IFRS 15
+Q-2019-T2,2019-T2,Résultats T2 et S1 2019,Rexel,https://www.rexel.com/app/uploads/2019/07/CP-Resultats-S1-2019.pdf#page=12,2026-12-24,Données publiées groupe
+Q-2019-T3,2019-T3,Ventes T3 2019,Rexel,https://www.rexel.com/app/uploads/2019/10/CP-Ventes-du-3eme-trimestre-2019.pdf#page=1,2026-12-24,Chiffres clés
+Q-2019-T4,2019-T4,Ventes T4 et résultats annuels 2019,Rexel,https://www.rexel.com/content/uploads/sites/3/2019/09/CP-Ventes-du-4eme-trimestre-et-resultats-annuels-2019.pdf#page=1,2026-12-24,Chiffres clés
+Q-2020-T1,2020-T1,Ventes T1 2020,Rexel,https://www.rexel.com/content/uploads/sites/3/2020/04/CP-Ventes-du-1er-trimestre-2020.pdf#page=2,2026-12-24,Analyse des ventes au 31 mars
+Q-2020-T2,2020-T2,Résultats T2 et S1 2020,Rexel,https://www.rexel.com/app/uploads/2020/07/cp-resultats-s1-2020-2.pdf#page=9,2026-12-24,"Table de correspondance des ventes, ventes publiées 2020"
+Q-2020-T3,2020-T3,Ventes T3 2020,Rexel,https://www.rexel.com/app/uploads/2020/10/cp-ventes-du-3eme-trimestre-2020.pdf#page=1,2026-12-24,Chiffres clés
+Q-2020-T4,2020-T4,Résultats annuels 2020,Rexel,https://www.rexel.com/content/uploads/sites/3/2020/10/cp-resultats-annuels-2020-actualisation-strategique.pdf#page=2,2026-12-24,Analyse des résultats au 31 décembre
+Q-2021-T1,2021-T1,Ventes T1 2021,Rexel,https://www.rexel.com/app/uploads/2021/04/cp-ventes-du-1er-trimestre-2021.pdf#page=1,2026-12-24,Chiffres clés
+Q-2021-T2,2021-T2,Résultats T2 et S1 2021,Rexel,https://www.rexel.com/app/uploads/2021/07/cp-resultats-s1-2021.pdf#page=2,2026-12-24,"Valeur publiée initiale et cohérente avec le total S1; une table comparative 2022 affiche 3725,1 (ALT-03)"
+Q-2021-T3,2021-T3,Ventes T3 2021,Rexel,https://www.rexel.com/app/uploads/2021/10/cp-ventes-du-3eme-trimestre-2021.pdf#page=2,2026-12-24,Analyse des ventes au 30 septembre
+Q-2021-T4,2021-T4,Ventes T4 et résultats annuels 2021,Rexel,https://www.rexel.com/app/uploads/2022/02/cp-resultats-2021.pdf#page=1,2026-12-24,Chiffres clés
+Q-2022-T1,2022-T1,Ventes T1 2022,Rexel,https://www.rexel.com/content/uploads/sites/3/2022/04/cp-ventes-du-1er-trimestre-2022.pdf#page=1,2026-12-24,Chiffres clés
+Q-2022-T2,2022-T2,Résultats T2 et S1 2022,Rexel,https://www.rexel.com/content/uploads/sites/3/2022/07/cp-resultats-s1-2022.pdf#page=2,2026-12-24,Ventes du T2 en données publiées
+Q-2022-T3,2022-T3,Ventes T3 2022,Rexel,https://www.rexel.com/app/uploads/2022/10/cp-ventes-du-3eme-trimestre-2022.pdf#page=1,2026-12-24,Chiffres clés
+Q-2022-T4,2022-T4,Ventes T4 et résultats annuels 2022,Rexel,https://www.rexel.com/app/uploads/2023/02/cp-resultats-2022-1.pdf#page=1,2026-12-24,Chiffres clés; conserver l’arrondi de source
+Q-2023-T1,2023-T1,Ventes T1 2023,Rexel,https://www.rexel.com/content/uploads/sites/3/2023/04/cp-ventes-du-1er-trimestre-2023-3.pdf#page=1,2026-12-24,Chiffres clés
+Q-2023-T2,2023-T2,Ventes T2 et résultats S1 2023,Rexel,https://www.rexel.com/content/uploads/sites/3/2023/07/cp-resultats-s1-2023.pdf#page=1,2026-12-24,Chiffres clés
+Q-2023-T3,2023-T3,Ventes T3 2023,Rexel,https://www.rexel.com/app/uploads/2020/10/cp-ventes-du-3eme-trimestre-2023.pdf#page=1,2026-12-24,Chiffres clés; intitulé du document confirme 2023 malgré le chemin URL
+Q-2023-T4,2023-T4,Ventes T4 et résultats annuels 2023,Rexel,https://www.rexel.com/content/uploads/sites/3/2024/02/cp-resultats-2023.pdf#page=1,2026-12-24,Chiffres clés
+Q-2024-T1,2024-T1,Ventes T1 2024,Rexel,https://www.rexel.com/content/uploads/sites/3/2024/01/communique-de-presse-ventes-du-1er-trimestre-2024.pdf#page=1,2026-12-24,Chiffres clés
+Q-2024-T2,2024-T2,Ventes T2 et résultats S1 2025,Rexel,https://www.rexel.com/app/uploads/2025/07/cp-ventes-du-t2-et-resultats-du-s1-2025.pdf#page=13,2026-12-24,Table de correspondance: ventes publiées 2024 (pas les ventes comparables)
+Q-2024-T3,2024-T3,Ventes T3 2024,Rexel,https://www.rexel.com/app/uploads/2024/10/communique-de-presse-ventes-du-3e-trimestre-2024.pdf#page=3,2026-12-24,"Ventes du groupe, données publiées"
+Q-2024-T4,2024-T4,Ventes T4 et résultats annuels 2024,Rexel,https://www.rexel.com/app/uploads/2025/06/cp-ventes-du-t4-resultats-2024.pdf#page=3,2026-12-24,"Ventes du groupe, données publiées"
+Q-2025-T1,2025-T1,Ventes T1 2025,Rexel,https://www.rexel.com/fr/ventes-du-premier-trimestre-2025,2026-12-24,"Chiffres clés, ventes en données publiées"
+Q-2025-T2,2025-T2,Ventes T2 et résultats S1 2025,Rexel,https://www.rexel.com/app/uploads/2025/07/cp-ventes-du-t2-et-resultats-du-s1-2025.pdf#page=13,2026-12-24,"Table de correspondance, ventes publiées 2025"
+Q-2025-T3,2025-T3,Ventes T3 2025,Rexel,https://www.rexel.com/app/uploads/2025/09/CP-Ventes-du-T3-2025.pdf#page=11,2026-12-24,"Annexe 3, ventes publiées 2025"
+Q-2025-T4,2025-T4,Ventes T4 et résultats annuels 2025,Rexel,https://www.rexel.com/fr/ventes-du-t4-et-resultats-2025,2026-12-24,Chiffres clés
+Q-2026-T1,2026-T1,Ventes T1 2026,Rexel,https://www.rexel.com/fr/ventes-du-premier-trimestre-2026-debut-dannee-solide,2026-12-24,"Chiffres clés, données publiées"
+Q-2026-T2,2026-T2,Ventes T2 et résultats S1 2026,Rexel,https://www.rexel.com/app/uploads/2026/05/CP-Ventes-du-T2-2026-et-resultats-S1-2026-.pdf#page=3,2026-12-24,"Ventes du groupe, tableau chiffres clés"
+Q-2026-T3,2026-T3,Ventes T3 2026,Rexel,https://www.rexel.com/app/uploads/2026/09/CP-Ventes-du-T3-2026.pdf#page=3,2026-12-24,"Ventes du groupe, données publiées"
+C-2020-S1,2020-S1,Rapport financier S1 2020,Rexel,https://www.rexel.com/app/uploads/2020/07/rexel-rapport-financier-semestriel-300620-1.pdf#page=9,2026-12-24,Total groupe publié S1 2020
+C-2020-FY,2020,États financiers consolidés 2020,Rexel,https://www.rexel.com/app/uploads/2021/02/rexel-rapport-financier-annuel-202012-fr.pdf#page=27,2026-12-24,Compte de résultat consolidé
+C-2021-S1,2021-S1,Rapport financier S1 2021,Rexel,https://www.rexel.com/content/uploads/sites/3/2021/07/rexel-rapport-financier-semestriel-300621.pdf#page=9,2026-12-24,Total groupe publié S1 2021
+C-2021-FY,2021,États financiers consolidés 2021,Rexel,https://www.rexel.com/app/uploads/2025/06/rexel-etats-financiers-et-resultats-consolides-2021.pdf#page=9,2026-12-24,Compte de résultat consolidé
+C-2022-S1,2022-S1,Rapport financier S1 2022,Rexel,https://www.rexel.com/content/uploads/sites/3/2022/07/rexel-etats-financiers-202206-fr-1.pdf#page=10,2026-12-24,Total groupe publié S1 2022
+ALT-01,2018-T1,États financiers T1 2018,Rexel,https://www.rexel.com/app/uploads/2018/04/Rexel-Etats-financiers-2018.03.pdf#page=4,2026-12-24,"Valeur initiale 3178,3 M€, remplacée par 3182,2 M€ (Q-2018-T1) suite à l’ajustement IFRS 15 indiqué à l’AG 2019"
+ALT-02,2017,Document de référence 2018,Rexel,https://www.rexel.com/content/uploads/sites/3/2019/04/DDR_2018_Rexel_VF-1.pdf#page=20,2026-12-24,"2017 initial 13310,1 M€; comparatif retraité 13303,0 M€. Série trimestrielle 2017 ici conservée en base initiale; ne pas mélanger les deux bases."
+ALT-03,2021-T2,Rapport financier S1 2022,Rexel,https://www.rexel.com/content/uploads/sites/3/2022/07/rexel-etats-financiers-202206-fr-1.pdf#page=10,2026-12-24,"Comparatif T2 2021 affiché 3725,1 M€, contre valeur initiale 3726,6 M€ (Q-2021-T2); écart non expliqué dans l’extrait consulté. Valeur initiale conservée, cohérente avec S1."
+ALT-04,2019,Document d’enregistrement universel 2019,Rexel,https://www.rexel.com/content/uploads/sites/3/2021/01/rexel-deu-2019-fr.pdf#page=20,2026-12-24,Retraitements IFRS 9/15 (2017) et IFRS 16 (2018); traiter la comparabilité des séries de rentabilité séparément.
