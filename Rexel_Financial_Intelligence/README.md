@@ -127,7 +127,6 @@ L'application Streamlit comprend cinq pages :
 | Simulateur 2027 | Scénarios prédéfinis et personnalisables |
 | Sources et méthode | Provenance, contrôles et limites méthodologiques |
 
-[**Ouvrir l'application interactive**](https://josue-financial-intelligence.streamlit.app/)
 
 ## 8. Méthodologie
 
@@ -149,15 +148,18 @@ L'application Streamlit comprend cinq pages :
 | [02_SQL](./02_SQL/) | Scripts SQL et indicateurs financiers |
 | [03_Python](./03_Python/) | Notebook d'analyse et de prévision |
 | [04_Documentation](./04_Documentation/) | Documentation du projet |
-| [data](./data/) | Données utilisées par l'application |
+| [data](./data/) | Données de référence et registres de provenance utilisés par l'application |
+| [.streamlit](./.streamlit/) | Configuration et lien vers l'application publique |
 | [tests](./tests/) | Tests automatisés |
 | [app.py](./app.py) | Application Streamlit |
 | [model.py](./model.py) | Fonctions de calcul financier |
 | [requirements.txt](./requirements.txt) | Dépendances Python |
 
-Le dépôt utilisé pour le déploiement est disponible ici :
+Les neuf CSV d'entrée se trouvent dans [01_Data_Preparation/Raw](./01_Data_Preparation/Raw/). Les registres de provenance sont copiés à l'identique dans `data/sources/` pour le fonctionnement autonome de l'application. Le dossier `data/` contient les résultats analytiques, et non une deuxième extraction à additionner aux données sources.
 
-[Repository technique — Financial Intelligence](https://github.com/josue5546/rexel-financial-intelligence)
+Le dépôt de déploiement est conservé séparément pour héberger l'application :
+
+[Dépôt technique — Financial Intelligence](https://github.com/josue5546/rexel-financial-intelligence)
 
 ## 10. Reproductibilité
 
@@ -193,7 +195,7 @@ Cette démarche vise à démontrer ma capacité à combiner intelligence artific
 
 **Source principale :** [Rexel — Site officiel](https://www.rexel.com/)
 
-Les références détaillées des publications financières sont disponibles dans les registres de provenance du projet.
+Les références détaillées des publications financières sont disponibles dans les [registres de provenance](./01_Data_Preparation/Raw/). Le [guide Power Query](./01_Data_Preparation/Guide_Preparation_Validation.md) documente les contrôles et les règles de comparabilité.
 
 Les principales limites sont les suivantes :
 

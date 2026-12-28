@@ -1,34 +1,9 @@
-\# Application interactive — Intelligence financière
+# Application interactive — Intelligence financière
 
+[**Ouvrir l'application Streamlit**](https://josue-financial-intelligence.streamlit.app/)
 
+Ce dossier contient la configuration de l'interface (`config.toml`). Les cinq pages, les résultats et les hypothèses sont décrits dans le [README du projet](../README.md).
 
-Cette application permet d'explorer les performances financières de Rexel, les prévisions de chiffre d'affaires et différents scénarios financiers.
+L'application publique est hébergée sur Streamlit Community Cloud depuis un [dépôt de déploiement séparé](https://github.com/josue5546/rexel-financial-intelligence).
 
-
-
-\[\*\*Ouvrir l'application interactive Streamlit\*\*](https://josue-financial-intelligence.streamlit.app/)
-
-
-
-\## Fonctionnalités
-
-
-
-\- Synthèse financière
-
-\- Analyse de la performance financière
-
-\- Prévisions du chiffre d'affaires
-
-\- Simulateur financier 2027
-
-\- Sources et méthodologie
-
-
-
-\[← Retour au projet](../README.md)
-
-
-
-\[← Retour au portfolio](https://github.com/josue5546/Josue-Portfolio)
-
+[← Retour au projet](../README.md) | [Portfolio](../../README.md)

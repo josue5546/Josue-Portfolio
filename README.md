@@ -78,7 +78,7 @@ The application is presented in French and distinguishes historical financial re
 
 **Tools:** Excel, Power Query, MySQL, Python, Pandas, Plotly, Streamlit and GitHub
 
-[Explore the project](./Rexel_Financial_Intelligence/)
+[Explore the project](./Rexel_Financial_Intelligence/) | [English executive summary (PDF)](./Rexel_Financial_Intelligence/04_Documentation/Executive_Summary_EN.pdf)
 
 [**Launch the Interactive Financial Intelligence Application**](https://josue-financial-intelligence.streamlit.app/)
 

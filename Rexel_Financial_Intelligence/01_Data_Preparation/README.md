@@ -1,54 +1,28 @@
-\# Préparation et validation des données financières
+# Préparation et validation des données financières
 
+Données extraites des publications financières publiques de Rexel et préparées avec Excel / Power Query.
 
+## Contenu
 
-Ce dossier présente les données financières sources et les procédures de nettoyage, de structuration et de validation réalisées avec Excel et Power Query.
+- [Fichiers sources — neuf CSV](./Raw/)
+- [Guide de préparation et de validation — requêtes Power Query et résultats de référence](./Guide_Preparation_Validation.md)
 
-
-
-\## Contenu
-
-
-
-\- \[Données financières sources — CSV](./Raw/)
-
-\- \[Guide de préparation et de validation — Power Query](./Guide\_Preparation\_Validation.md)
-
-
-
-\## Résultats de validation
-
-
+## Contrôles de qualité
 
 | Indicateur | Résultat |
-
 | --- | ---: |
-
 | Fichiers CSV | 9 |
-
 | Enregistrements | 199 |
-
 | Doublons de clés | 0 |
-
 | Valeurs obligatoires manquantes | 0 |
-
-| Contrôles de rapprochement | 379 |
-
+| Cellules facultatives nulles conservées | 46 |
 | Rapprochements exacts | 292 |
-
 | Écarts d'arrondi acceptés | 87 |
-
 | Anomalies hors tolérance | 0 |
+| Total des rapprochements | 379 |
 
+Les neuf CSV constituent les entrées de la préparation. Les quatre registres de provenance sont également présents dans `../data/sources/` pour permettre à l'application de les afficher sans dépendre de ce dossier. Il s'agit de copies identiques, non d'observations supplémentaires.
 
+Le classeur Excel local n'est pas publié. Le guide contient les requêtes M et les contrôles nécessaires à sa reconstruction, sans imposer un chemin de connexion personnel.
 
-Les données proviennent des publications financières publiques de Rexel.
-
-
-
-Le guide contient les requêtes Power Query nécessaires pour reproduire les traitements.
-
-
-
-\[← Retour au projet](../README.md)
-
+[← Retour au projet](../README.md)
